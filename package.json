@@ -1,0 +1,16 @@
+{
+  "name": "flyrank-polite-scraper",
+  "version": "1.0.0",
+  "description": "FlyRank Backend AI Engineering - W5 A9: a polite scraper that turns three Books to Scrape catalogue pages into 60 checked JSON records",
+  "main": "src/index.js",
+  "scripts": {
+    "scrape": "node src/index.js",
+    "scrape:broken": "node src/index.js --with-broken"
+  },
+  "keywords": ["flyrank", "scraper", "cheerio", "zod"],
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "zod": "^3.23.8"
+  }
+}
