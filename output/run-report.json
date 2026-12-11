@@ -1,0 +1,13 @@
+{
+  "start_time": "2026-12-11T19:21:31.811Z",
+  "duration_ms": 1047,
+  "catalogue_pages": 3,
+  "detail_pages": 61,
+  "pages_fetched": 1,
+  "cache_hits": 63,
+  "valid_records": 60,
+  "invalid_records": 0,
+  "failed_pages": 1,
+  "user_agent": "FlyRankInternship-A9/1.0 (+https://github.com/omar12209388-dot/flyrank-polite-scraper)",
+  "delay_ms": 500
+}
